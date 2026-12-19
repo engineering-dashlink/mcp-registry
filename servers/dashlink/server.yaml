@@ -1,0 +1,23 @@
+name: dashlink
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - url-shortener
+    - qr-codes
+    - analytics
+    - remote
+about:
+  title: Dashlink
+  description: Create and manage short links, QR codes, campaigns and App Dynamic Links, and query link analytics with Dashlink.
+  icon: https://raw.githubusercontent.com/Dashlink-ai/dashlink-agent-plugins/main/assets/logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.dashlink.ai/mcp
+oauth:
+  - provider: dashlink
+    secret: dashlink.personal_access_token
+    env: DASHLINK_PERSONAL_ACCESS_TOKEN
